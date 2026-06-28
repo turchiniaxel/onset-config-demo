@@ -29,3 +29,4 @@ globs: ["**/*"]
 - Use dependency injection for better testability
 - Implement proper error handling
 - Follow single responsibility principle
+- Rule Update*
